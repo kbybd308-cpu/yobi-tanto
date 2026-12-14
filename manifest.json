@@ -1,0 +1,8 @@
+{
+  "name": "予備試験短答 過去問演習ツール",
+  "short_name": "予備短答",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e2e8f0",
+  "theme_color": "#0f172a"
+}
